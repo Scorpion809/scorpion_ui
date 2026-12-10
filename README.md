@@ -1,1 +1,1 @@
-# scorpion_ui
+# My own project, Scorpion-UI Components (in development)
